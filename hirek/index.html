@@ -1,64 +1,176 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu" data-bs-theme="light" data-search-index="/search-index.json">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hírek · Prom-CMS</title>
-            <link rel="preload" as="style" href="/build/assets/app-CgRiu1kQ.css" /><link rel="modulepreload" as="script" href="/build/assets/app-DQmwXMuk.js" /><link rel="stylesheet" href="/build/assets/app-CgRiu1kQ.css" data-navigate-track="reload" /><script type="module" src="/build/assets/app-DQmwXMuk.js" data-navigate-track="reload"></script></head>
-<body class="d-flex flex-column min-vh-100">
+    <title>Hírek · Irány a Bükk</title>
+                                <link rel="alternate" hreflang="hu" href="/hirek">
+                    <link rel="alternate" hreflang="en" href="/en/news">
+                            <link rel="alternate" hreflang="x-default" href="/hirek">
+                <link rel="stylesheet" href="/vendor/bootstrap/bootstrap.min.css?v=1797368142">
+    <link rel="stylesheet" href="/css/roam.css?v=1797360902">
+    <link rel="stylesheet" href="/css/app.css?v=1797371347">
+    <script defer src="/vendor/bootstrap/bootstrap.bundle.min.js?v=1797368142"></script>
+    <script type="module" src="/js/app.js?v=1797370022"></script>
+</head>
+<body>
     
-    <header class="border-bottom">
-        <nav class="navbar navbar-expand-lg bg-body" aria-label="Site">
-            <div class="container">
-                <a href="/" class="navbar-brand fw-semibold">Prom-CMS</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-navbar"
-                        aria-controls="site-navbar" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-end" id="site-navbar">
-                    <ul class="navbar-nav" aria-label="Main navigation">
+
+    
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg container-xl" aria-label="Site">
+            <a class="brand navbar-brand" href="/" aria-label="Irány a Bükk – kezdőlap">
+            <img src="/media/5/conversions/minimalista-hegyi-taj-napkoronggal-md.jpg" alt="" class="brand-logo">
+                <span class="brand-name">Irány a Bükk<span class="brand-dot" aria-hidden="true">.</span></span>
+    </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-navbar"
+                    aria-controls="site-navbar" aria-expanded="false" aria-label="Menü megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="site-navbar">
+                
+                <ul class="navbar-nav mx-auto gap-lg-2" aria-label="Főmenü">
                         <li class="nav-item">
                 <a href="/" class="nav-link"
                                       >Főoldal</a>
             </li>
                                 <li class="nav-item">
                 <a href="/hirek" class="nav-link active"
-                    target="_blank" rel="noopener"                     aria-current="page" >Hírek</a>
+                                       aria-current="page" >Hírek</a>
             </li>
                                 <li class="nav-item">
                 <a href="/turautak" class="nav-link"
                                       >Túrautak</a>
             </li>
+                                <li class="nav-item dropdown nav-hover-dropdown">
+                <a href="/tudnivalok" class="nav-link"
+                                      >Tudnivalók</a>
+                
+                <button type="button" class="nav-link dropdown-toggle nav-submenu-toggle"
+                        data-bs-toggle="dropdown" aria-expanded="false"
+                        aria-label="Almenü megnyitása: Tudnivalók"></button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li>
+        <a href="/hogyan-keszuljek-fel" class="dropdown-item" style="padding-left: 1rem"
+                      >Hogyan készüljek fel</a>
+    </li>
+                    </ul>
+            </li>
             </ul>
+                <div class="d-flex align-items-center gap-2 nav-actions ms-lg-auto">
+                                            <nav class="language-switch" aria-label="Nyelv">
+                                                            <a href="/hirek" lang="hu" hreflang="hu"
+                                   title="Magyar" class="active"
+                                    aria-current="true" >HU</a>
+                                                            <a href="/en/news" lang="en" hreflang="en"
+                                   title="English" class=""
+                                   >EN</a>
+                                                    </nav>
+                                       
                 </div>
             </div>
         </nav>
     </header>
 
-    <main class="container py-5 flex-grow-1">
-        <h1 class="display-6 fw-bold">Hírek</h1>
+    <main id="main" tabindex="-1">
+        <div class="container-xl section-space pt-0">
+        <header class="page-header">
+            <nav class="crumb" aria-label="Morzsamenü">
+    <a href="/">Kezdőlap</a>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+                    <span  aria-current="page" >Hírek</span>
+            </nav>
+            <div class="eyebrow">Terepnapló</div>
+            <h1 class="page-title">Hírek</h1>
+                            <div class="page-intro"></div>
+                    </header>
 
-            <div class="vstack gap-4 mt-3"></div>
-    
-            <div class="vstack gap-4 mt-5">
-                                            <article class="card">
-                    <div class="row g-0">
-                                                <div class="col-12">
-                            <div class="card-body">
-                                <time datetime="2026-12-14T13:26:00+00:00" class="small text-body-secondary">December 14, 2026</time>
-                                <h2 class="h5 card-title mt-1"><a href="/hirek/hello-vilag-hir" class="stretched-link text-decoration-none">Helló világ hír</a></h2>
-                                                                    <p class="card-text text-body-secondary">sdfsd</p>
-                                                            </div>
+                    <div class="row g-3 g-lg-4">
+                                                        <div class="col-12 col-md-6 col-lg-4">
+                        <article class="listing-card">
+                            <a class="card-art" href="/hirek/hello-vilag-hir" tabindex="-1" aria-hidden="true">
+                                                                <span class="tag" style="--tag: var(--sky)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5c4-1 6 0 8 2 2-2 4-3 8-2v14c-4-1-6 0-8 2-2-2-4-3-8-2ZM12 7v14"/></svg>
+Hírek</span>
+                            </a>
+                            <div class="card-inner">
+                                <div class="card-kicker"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
+<time datetime="2026-12-14T13:26:00+00:00">2026. december 14.</time></div>
+                                <h2 class="card-title"><a href="/hirek/hello-vilag-hir">Helló világ hír</a></h2>
+                                                                    <p class="card-desc">sdfsd</p>
+                                                                <div class="card-meta">
+                                    <span>Tovább olvasom</span>
+                                    <a class="card-arrow" href="/hirek/hello-vilag-hir" aria-label="Helló világ hír elolvasása"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                            </div>
+
                         </div>
-                    </div>
-                </article>
-                    </div>
     </main>
 
-    <footer class="border-top bg-body-tertiary">
-        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3 py-4 small text-body-secondary">
-            <span>&copy; 2026 Prom-CMS</span>
-                    </div>
+    <footer class="site-footer">
+        <div class="container-xl">
+            <div class="row g-4 align-items-start">
+                <div class="col-lg-5">
+                    <a class="brand" href="/" aria-label="Irány a Bükk – kezdőlap">
+            <img src="/media/5/conversions/minimalista-hegyi-taj-napkoronggal-md.jpg" alt="" class="brand-logo">
+                <span class="brand-name">Irány a Bükk<span class="brand-dot" aria-hidden="true">.</span></span>
+    </a>
+                                                        </div>
+                <div class="col-lg-4">
+                                    </div>
+                            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Irány a Bükk.</span>
+                                                    <span>Kíváncsi embereknek készült <span class="brand-dot" aria-hidden="true">✳</span></span>
+                            </div>
+        </div>
     </footer>
+
+    
+    <div class="modal fade" id="search-modal" tabindex="-1" aria-labelledby="search-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h4" id="search-title">Találd meg a következő kalandod</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bezárás"></button>
+                </div>
+                <div class="modal-body">
+                    <label class="visually-hidden" for="site-search">Keresés a weboldalon</label>
+                    <input id="site-search" class="form-control form-control-lg" type="search" placeholder="Útvonalak, helyek, történetek keresése…" autocomplete="off" data-search-input>
+                    <div class="mt-3" aria-live="polite" data-search-results>
+                        <p class="text-secondary">Keress útvonalakat, helyeket, történeteket és látogatói információkat.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="offcanvas offcanvas-end trip-panel" tabindex="-1" id="trip-panel" aria-labelledby="trip-title">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-title" id="trip-title">Utazásom.</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Bezárás"></button>
+        </div>
+        <div class="offcanvas-body">
+            <p class="text-secondary">Kedvenc útvonalaid és helyeid, ezen az eszközön mentve.</p>
+            <div data-trip-list></div>
+            <div class="empty-state" data-trip-empty>
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.8 8.6c0 4.2-8.8 9.5-8.8 9.5S3.2 12.8 3.2 8.6a4.5 4.5 0 0 1 8.8-1.3 4.5 4.5 0 0 1 8.8 1.3Z"/></svg>
+                <h2 class="h4 mt-3">A következő kalandod itt kezdődik.</h2>
+                <p class="mb-0">Koppints egy útvonal szívére a mentéshez.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast align-items-center position-fixed bottom-0 end-0 m-3" role="status" aria-live="polite" aria-atomic="true" data-toast>
+        <div class="d-flex">
+            <div class="toast-body" data-toast-text></div>
+            <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Bezárás"></button>
+        </div>
+    </div>
+    <script type="application/json" id="site-strings">{"searchHint":"Keress \u00fatvonalakat, helyeket, t\u00f6rt\u00e9neteket \u00e9s l\u00e1togat\u00f3i inform\u00e1ci\u00f3kat.","noResults":"Nincs tal\u00e1lat. Pr\u00f3b\u00e1lj m\u00e1sik kulcssz\u00f3t.","result":":count tal\u00e1lat","results":":count tal\u00e1lat","saveTitle":":title ment\u00e9se az utaz\u00e1sodhoz","removeTitle":":title elt\u00e1vol\u00edt\u00e1sa az utaz\u00e1sodb\u00f3l","saved":"Elmentve az utaz\u00e1somhoz","save":"Ment\u00e9s az utaz\u00e1somhoz","added":"Hozz\u00e1adva az utaz\u00e1sodhoz.","removed":"Elt\u00e1vol\u00edtva az utaz\u00e1sodb\u00f3l.","sessionOnly":"Csak erre a munkamenetre mentve.","start":"Rajt","finish":"C\u00e9l"}</script>
 </body>
 </html>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Prom-CMS" xmlns="http://www.topografix.com/GPX/1/1">
+ <metadata>
+  <name>Másik út</name>
+ </metadata>
+ <trk>
+  <name>Másik út</name>
+  <trkseg>
+   <trkpt lat="47.4435610" lon="18.3905520"/>
+   <trkpt lat="47.4429320" lon="18.3907860"/>
+   <trkpt lat="47.4413750" lon="18.3916300"/>
+   <trkpt lat="47.4365910" lon="18.3939510"/>
+   <trkpt lat="47.4353150" lon="18.3946470"/>
+   <trkpt lat="47.4346600" lon="18.3950850"/>
+   <trkpt lat="47.4344140" lon="18.3950320"/>
+   <trkpt lat="47.4300550" lon="18.3960800"/>
+   <trkpt lat="47.4284920" lon="18.3963940"/>
+   <trkpt lat="47.4254890" lon="18.3964630"/>
+   <trkpt lat="47.4233110" lon="18.3961100"/>
+   <trkpt lat="47.4208180" lon="18.3955120"/>
+   <trkpt lat="47.4188560" lon="18.3941420"/>
+   <trkpt lat="47.4177300" lon="18.3931330"/>
+   <trkpt lat="47.4160770" lon="18.3919280"/>
+   <trkpt lat="47.4158880" lon="18.3921100"/>
+   <trkpt lat="47.4147380" lon="18.3943880"/>
+   <trkpt lat="47.4143960" lon="18.3945550"/>
+   <trkpt lat="47.4130530" lon="18.3963970"/>
+   <trkpt lat="47.4102820" lon="18.3996780"/>
+   <trkpt lat="47.4102150" lon="18.3995960"/>
+   <trkpt lat="47.4042690" lon="18.4048330"/>
+   <trkpt lat="47.4001020" lon="18.4072770"/>
+   <trkpt lat="47.3996580" lon="18.4066930"/>
+   <trkpt lat="47.3871520" lon="18.4412030"/>
+   <trkpt lat="47.3853340" lon="18.4493460"/>
+   <trkpt lat="47.3849910" lon="18.4506880"/>
+   <trkpt lat="47.3848900" lon="18.4538570"/>
+   <trkpt lat="47.3826060" lon="18.4569310"/>
+   <trkpt lat="47.3822820" lon="18.4565680"/>
+   <trkpt lat="47.3502920" lon="18.4606960"/>
+   <trkpt lat="47.3499160" lon="18.4611190"/>
+   <trkpt lat="47.3376830" lon="18.5215740"/>
+   <trkpt lat="47.3142060" lon="18.5468540"/>
+   <trkpt lat="47.3142050" lon="18.5474960"/>
+   <trkpt lat="47.3145140" lon="18.5480670"/>
+   <trkpt lat="47.3099530" lon="18.5540300"/>
+   <trkpt lat="47.3098060" lon="18.5541170"/>
+   <trkpt lat="47.3060200" lon="18.5574010"/>
+   <trkpt lat="47.3060810" lon="18.5575190"/>
+   <trkpt lat="47.2566190" lon="18.6222780"/>
+   <trkpt lat="47.2567090" lon="18.6224160"/>
+   <trkpt lat="47.2520210" lon="18.6294250"/>
+   <trkpt lat="47.2489280" lon="18.6335530"/>
+   <trkpt lat="47.2460180" lon="18.6364140"/>
+   <trkpt lat="47.2459420" lon="18.6362940"/>
+   <trkpt lat="47.2452510" lon="18.6355450"/>
+   <trkpt lat="47.2434640" lon="18.6336280"/>
+   <trkpt lat="47.2434250" lon="18.6335240"/>
+   <trkpt lat="47.2420950" lon="18.6348880"/>
+  </trkseg>
+ </trk>
+</gpx>
