@@ -1,4 +1,5 @@
 {
-  "preview_urls": true,
-  "previews": {}
+  "name": "my-static-site",
+  "compatibility_date": "2026-12-17",
+  "pages_build_output_dir": "./public"
 }
